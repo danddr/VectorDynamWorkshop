@@ -40,6 +40,10 @@ const IndexPage = () => (
       epidemiological relevance.
     </p>
 
+
+<img src="/assets/photos/Heidelberg2026.jpg" alt="Group photo, Heidelberg 2026 workshop" />
+
+
     <h2>Organisers</h2>
     <p>
       This workshop is jointly organised by the Heidelberg University (Germany), The Cyprus Institute (Cyprus), AVIA-GIS (Belgium), and the
