@@ -42,6 +42,10 @@ const days = [
     heading: "Tuesday 24 November",
     folder: "24Nov/",
     talks: [
+       {
+        label: "Peter Fransson: Temperature-dependent Culex sp life-history traits",
+        file: "1_Fransson.pdf",
+      },
       {
         label: "Cedric Marsboom: What data do we have available for modelling the WNV enzootic cycle?",
         file: "2_Marsboom_WNVData.pdf",
